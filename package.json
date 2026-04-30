@@ -1,0 +1,45 @@
+{
+  "name": "pebble-tempest-weather",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "pebble": {
+    "sdkVersion": "3",
+    "displayName": "Tempest Weather",
+    "uuid": "a7c4e9f1-23b5-4d8a-96e2-0f1c3b5d7e9a",
+    "shortName": "Tempest",
+    "longName": "Tempest Weather Station",
+    "companyName": "kbaker827",
+    "versionLabel": "1.0",
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "appKeys": {
+      "KEY_TEMP": 0,
+      "KEY_FEELS_LIKE": 1,
+      "KEY_HUMIDITY": 2,
+      "KEY_WIND_SPEED": 3,
+      "KEY_WIND_DIR": 4,
+      "KEY_UV": 5,
+      "KEY_PRESSURE": 6,
+      "KEY_STATION_NAME": 7,
+      "KEY_LAST_UPDATED": 8,
+      "KEY_WIND_GUST": 9,
+      "KEY_SOLAR_RADIATION": 10,
+      "KEY_PRECIP_RATE": 11,
+      "KEY_ERROR": 99
+    },
+    "resources": {
+      "media": []
+    },
+    "capabilities": []
+  }
+}

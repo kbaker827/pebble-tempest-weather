@@ -1,0 +1,4 @@
+build/
+.pebble-linked-libs
+node_modules/
+*.pbw
