@@ -13,6 +13,7 @@ A Pebble watchapp that displays live data from your [WeatherFlow Tempest](https:
 | UV Index | Current UV index |
 | Pressure | Sea-level pressure in mb |
 | Precipitation | Current rain rate in/hr |
+| Lightning | Strikes in the last hour, distance to last strike (mi), and time of last strike — displayed in yellow on color watches |
 | Updated | Timestamp of the last observation |
 
 ## Setup
