@@ -74,9 +74,19 @@ function fetchAndSend() {
     var precipRateIn  = obs.precip            || 0;  // mm — convert below
     var timestamp     = obs.timestamp                || 0;
 
+    // Lightning fields
+    var lightningCount = obs.lightning_strike_count_last_1hr || 0;
+    var lightningDistKm = obs.lightning_strike_last_distance || 0;
+    var lightningEpoch  = obs.lightning_strike_last_epoch    || 0;
+
     // precip_rate comes in mm/min from some endpoints; REST obs uses mm total
     // We'll display it as-is scaled to in/hr (1 mm/hr = 0.03937 in/hr)
     var precipRateInHr = Math.round(precipRateIn * 0.03937 * 100); // hundredths of inch/hr
+
+    // km → miles, rounded
+    var lightningDistMi = Math.round(lightningDistKm * 0.621371);
+
+    var lightningLastStr = (lightningEpoch > 0) ? formatTime(lightningEpoch) : 'None';
 
     var msg = {
       '0':  toF(tempC),
@@ -89,8 +99,11 @@ function fetchAndSend() {
       '7':  stationName.substring(0, 46),
       '8':  formatTime(timestamp),
       '9':  toMph(windGustMs),
-      '10': 0,            // solar radiation (not displayed, reserved)
-      '11': precipRateInHr
+      '10': 0,
+      '11': precipRateInHr,
+      '12': lightningCount,
+      '13': lightningDistMi,
+      '14': lightningLastStr
     };
 
     Pebble.sendAppMessage(msg, function() {

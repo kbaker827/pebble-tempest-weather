@@ -35,6 +35,9 @@
       "KEY_WIND_GUST": 9,
       "KEY_SOLAR_RADIATION": 10,
       "KEY_PRECIP_RATE": 11,
+      "KEY_LIGHTNING_COUNT": 12,
+      "KEY_LIGHTNING_DIST": 13,
+      "KEY_LIGHTNING_LAST": 14,
       "KEY_ERROR": 99
     },
     "resources": {
