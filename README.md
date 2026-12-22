@@ -1,5 +1,7 @@
 # Tempest Weather — Pebble Watchapp
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A Pebble watchapp that displays live data from your [WeatherFlow Tempest](https://weatherflow.com/tempest-weather-system/) weather station.
 
 ## What it shows
